@@ -1,0 +1,5 @@
+# Data: too big, rebuilt by scripts 1 and 2
+data/
+
+# Python cache files (created automatically when running scripts)
+__pycache__/
